@@ -41,5 +41,9 @@ if(xml[i].getAttributeNode("service").value == "youtubelive") {
   handle = "【Periscope】" + handle;
 } else if(xml[i].getAttributeNode("service").value == "mixer") {
   handle = "【Mixer】" + handle;
+} else if(xml[i].getAttributeNode("service").value == "mildom") {
+  handle = "【Mildom】" + handle;
+} else if(xml[i].getAttributeNode("service").value == "nimotv") {
+  handle = "【NimoTV】" + handle;
 }
 ```
